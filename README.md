@@ -1,7 +1,6 @@
 # Hi, I'm Hariharan 👋
 
 **Software Engineer | Full-Stack, Mobile, Cloud & Applied AI**
-Chennai, India
 
 I build full-stack web and mobile products end to end, from requirements and architecture to CI/CD, monitoring and production support, and I add AI features where they help.
 
