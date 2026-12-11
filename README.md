@@ -57,4 +57,4 @@ Self-hostable media downloader with a FastAPI backend, Next.js frontend and plug
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/hari0701) · [Email](mailto:hari07.at@gmail.com)
+[Portfolio](https://hariharanat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hari0701) · [Email](mailto:hari07.at@gmail.com)
