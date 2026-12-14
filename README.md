@@ -1,17 +1,18 @@
 # Hi, I'm Hariharan 👋
 
-**Software Engineer | Full-Stack, Mobile, Cloud & Applied AI**
+**Software Engineer | Applied AI, Full-Stack, Mobile & Cloud**
+Senior Platform Engineer at [Infiligence Technologies](https://www.infiligence.com/) · Chennai, India
 
-I build full-stack web and mobile products end to end, from requirements and architecture to CI/CD, monitoring and production support, and I add AI features where they help.
+I build document-intelligence systems and ship full-stack web and mobile products end to end, from requirements and architecture to CI/CD, monitoring and production support.
 
 ---
 
 ## What I work on
 
-- **Full-stack web and mobile apps.** React, Next.js and React Native on the front end, with Python and Node.js behind them, shipped to web, iOS and Android.
-- **Backends and APIs.** REST APIs with authentication and validation, built on Azure and AWS, with CI/CD and monitoring.
-- **Product delivery from first idea to production.** Requirements, architecture, releases and support. I've been the first engineer on a team and owned the whole path.
-- **AI features in real products.** LLM and vision-model features on Amazon Bedrock and Azure AI Foundry, tracked for latency, token use, cost and failures.
+- **Document intelligence:** custom extraction pipelines that use Vision Language Models on Amazon Bedrock, with field-level provenance so every extracted value traces back to its page and text location. AI is used only where deterministic parsing falls short, which keeps cost down and works across any document layout.
+- **Applied AI:** Amazon Bedrock and Microsoft Azure AI Foundry, with observability on latency, token usage, cost and failures.
+- **Full-stack and mobile:** React, Next.js, Node.js, NestJS, FastAPI, React Native and Flutter, shipped to web, iOS and Android.
+- **Cloud:** Azure, AWS and DigitalOcean, with CI/CD on Azure DevOps and GitHub Actions.
 
 ---
 
@@ -28,13 +29,21 @@ A teaching operating system in Rust (`#![no_std]`, one dependency). It narrates 
 
 `Rust` · `no_std` · `x86_64` · paging · COW · demand paging · ELF · FAT16 · ring 3 · syscalls · SMP bring-up
 
+### [GlasshouseDB](https://github.com/Hari0701/glasshousedb): a database that shows its work
+
+A multi-language database engine (Rust storage, Go SQL layer, Python cost estimator). Every query returns a trace of exactly how it was answered, and every write is versioned so you can query any earlier state.
+
+- **ACID transactions**, proven with a real crash-recovery test: SIGKILL at random points mid-transaction, 25/25 trials recovered entirely present or entirely absent.
+- **An in-process (cgo/FFI) storage path** that closes the gap an internal gRPC hop was creating — up to **18.5x faster**, and it now beats both SQLite and PostgreSQL on point lookups.
+- **Multi-database support and triggers**, versioned time-travel queries (`AS OF VERSION`), and a Next.js dashboard — all shipped in one Docker image.
+
+`Rust` · `Go` · `Python` · `Next.js` · `Docker` · gRPC · cgo/FFI · ACID · WAL
+
 ### [react-native-v3-recaptcha](https://www.npmjs.com/package/react-native-v3-recaptcha)
 
 Open-source npm library for invisible Google reCAPTCHA v3 in React Native, with a promise-based API, error handling and retries. 1,200+ downloads and used in real-world apps.
 
-`TypeScript` · `React Native`
-
-### [Sourced](https://sourced-silk.vercel.app): PDF table extraction
+### [Sourced](https://sourced-silk.vercel.app): PDF extraction engine
 
 Two-stage extraction: geometric table detection first, then a vision model only to repair tables geometry cannot solve (borderless or scanned). A live demo compares it side by side with the pdfplumber baseline. `Python` · `FastAPI` · `Next.js`
 
@@ -47,7 +56,7 @@ Self-hostable media downloader with a FastAPI backend, Next.js frontend and plug
 ## Tech stack
 
 **Languages:** TypeScript, JavaScript, Python, Rust
-**AI:** Amazon Bedrock, Azure AI Foundry, Vision Language Models
+**AI:** Amazon Bedrock, Azure AI Foundry, Vision Language Models, OCR, document extraction
 **Frontend and mobile:** React, Next.js, Angular, React Native, Flutter, Tailwind CSS
 **Backend:** Node.js, NestJS, Express, FastAPI
 **Cloud and DevOps:** Azure, AWS, DigitalOcean, Firebase, Docker, GitHub Actions, Azure DevOps
