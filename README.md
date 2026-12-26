@@ -53,6 +53,16 @@ Self-hostable media downloader with a FastAPI backend, Next.js frontend and plug
 
 ---
 
+## Open source
+
+I publish updated versions of libraries that are no longer maintained.
+
+- **React 19 replacements:** [react-sticky-19](https://www.npmjs.com/package/react-sticky-19), [react-transition-group-19](https://www.npmjs.com/package/react-transition-group-19), [react-input-mask-19](https://www.npmjs.com/package/react-input-mask-19), [react-sizeme-19](https://www.npmjs.com/package/react-sizeme-19)
+- **Python 3.11+ fixes:** [fs-maintained](https://pypi.org/project/fs-maintained/), [aioredis-maintained](https://pypi.org/project/aioredis-maintained/), [ratelimiter-maintained](https://pypi.org/project/ratelimiter-maintained/)
+- **Also:** [nprogress-ts](https://www.npmjs.com/package/nprogress-ts), [react-native-parsed-text-next](https://www.npmjs.com/package/react-native-parsed-text-next), [react-native-confetti-cannon-ts](https://www.npmjs.com/package/react-native-confetti-cannon-ts)
+
+---
+
 ## Tech stack
 
 **Languages:** TypeScript, JavaScript, Python, Rust
