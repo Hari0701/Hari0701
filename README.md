@@ -43,9 +43,9 @@ A multi-language database engine (Rust storage, Go SQL layer, Python cost estima
 
 Open-source npm library for invisible Google reCAPTCHA v3 in React Native, with a promise-based API, error handling and retries. 1,200+ downloads and used in real-world apps.
 
-### [Sourced](https://sourced-silk.vercel.app): PDF extraction engine
+### [doclens](https://doclens-demo.web.app): PDF extraction engine that keeps exact layout
 
-Two-stage extraction: geometric table detection first, then a vision model only to repair tables geometry cannot solve (borderless or scanned). A live demo compares it side by side with the pdfplumber baseline. `Python` · `FastAPI` · `Next.js`
+A from-scratch Rust core with its own PDF parser, content interpreter, fonts and table analysis. The demo's inspector draws what it read on top of the page; try the samples or upload your own. `Rust` · PDF internals · `Docker` · Cloud Run
 
 ### [vid-downloadr](https://github.com/Hari0701/vid-downloadr)
 
